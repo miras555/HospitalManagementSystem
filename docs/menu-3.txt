@@ -1,0 +1,38 @@
+INPUT
+6
+2
+2000
+7
+2
+3000
+7
+2
+5000
+0
+
+ACTUAL OUTPUT
+Hospital Management System - Yasin Khan
+Polymorphism demonstration:
+Patient{id=2, name=Ali Nur, age=35, diagnosis=Flu, balance=5000.0}
+Patient{id=1, name=Amina Bek, age=28, diagnosis=Migraine, balance=0.0}
+Patient{id=3, name=Dana Askar, age=42, diagnosis=Hypertension, balance=12000.0}
+Doctor{id=5, name=Sara Khan, age=45, specialization=General medicine, salary=650000.0}
+Doctor{id=4, name=Timur Omar, age=39, specialization=Neurology, salary=700000.0}
+Doctor{id=6, name=Murat Aman, age=50, specialization=Cardiology, salary=800000.0}
+1 Patients | 2 Doctors | 3 Departments | 4 Appointments | 5 Find person | 6 Add charge | 7 Pay bill | 8 Update specialization | 0 Exit
+Enter person ID:
+Enter amount:
+Operation successful
+Patient{id=2, name=Ali Nur, age=35, diagnosis=Flu, balance=7000.0}
+1 Patients | 2 Doctors | 3 Departments | 4 Appointments | 5 Find person | 6 Add charge | 7 Pay bill | 8 Update specialization | 0 Exit
+Enter person ID:
+Enter amount:
+Operation successful
+Patient{id=2, name=Ali Nur, age=35, diagnosis=Flu, balance=4000.0}
+1 Patients | 2 Doctors | 3 Departments | 4 Appointments | 5 Find person | 6 Add charge | 7 Pay bill | 8 Update specialization | 0 Exit
+Enter person ID:
+Enter amount:
+Operation rejected; balance unchanged
+Patient{id=2, name=Ali Nur, age=35, diagnosis=Flu, balance=4000.0}
+1 Patients | 2 Doctors | 3 Departments | 4 Appointments | 5 Find person | 6 Add charge | 7 Pay bill | 8 Update specialization | 0 Exit
+Goodbye

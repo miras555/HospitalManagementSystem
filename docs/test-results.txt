@@ -1,0 +1,18 @@
+PASS: Unique IDs across subclasses and constructors
+PASS: Invalid constructors use safe defaults
+PASS: Invalid setters preserve existing values
+PASS: Charge 2000: 5000 -> 7000
+PASS: Pay 3000: 7000 -> 4000
+PASS: Overpayment rejected without mutation
+PASS: Invalid billing amount rejected: 0.0
+PASS: Invalid billing amount rejected: -1.0
+PASS: Invalid billing amount rejected: NaN
+PASS: Invalid billing amount rejected: Infinity
+PASS: Invalid billing amount rejected: -Infinity
+PASS: Charge overflow rejected
+PASS: Appointment retains shared references and sees doctor update
+PASS: Composition owns distinct validated details
+PASS: Aggregation retains doctor identity and protects array
+PASS: Relationship displays contain linked objects and owned details
+PASS: Interface and overridden Object method
+All 17 domain checks passed.
